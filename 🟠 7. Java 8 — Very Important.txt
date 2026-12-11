@@ -1,0 +1,24 @@
+🟠 7. Java 8 — Very Important
+
+Fresher interview mein bhi frequently aata hai.
+
+Lambda Expression
+Functional Interface
+Predicate
+Consumer
+Supplier
+Function
+Method Reference
+Stream API
+filter()
+map()
+sorted()
+forEach()
+collect()
+reduce()
+distinct()
+limit()
+count()
+Optional
+Default method
+Static method in interface
