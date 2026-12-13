@@ -1,0 +1,214 @@
+
+==================================================
+          COMPLETE REACT.JS SYLLABUS
+          BEGINNER TO ADVANCED
+==================================================
+
+PHASE 1: JAVASCRIPT PREREQUISITES
+----------------------------------
+1. let, const and var
+2. Arrow Functions
+3. Template Literals
+4. Destructuring
+5. Spread and Rest Operators
+6. Array Methods
+   - map()
+   - filter()
+   - reduce()
+   - find()
+   - forEach()
+7. Object Methods
+8. Modules (import/export)
+9. Promises
+10. Async/Await
+11. Fetch API
+12. DOM Manipulation
+13. Event Handling
+14. Ternary Operator
+15. Optional Chaining
+
+
+PHASE 2: REACT.JS FUNDAMENTALS
+----------------------------------
+1. What is React.js?
+2. Why React.js?
+3. Features of React.js
+4. Advantages of React.js
+5. SPA vs MPA
+6. Virtual DOM
+7. Real DOM vs Virtual DOM
+8. How React Works
+9. Creating React App using Vite
+10. React Project Structure
+11. JSX
+12. JSX Rules
+13. Components
+14. Functional Components
+15. Component Reusability
+16. Props
+17. Props vs State
+18. Event Handling
+19. Conditional Rendering
+20. Lists and Keys
+21. CSS in React
+22. React Fragments
+
+
+PHASE 3: REACT HOOKS
+----------------------------------
+1. What are React Hooks?
+2. Rules of Hooks
+3. useState()
+4. useEffect()
+5. useContext()
+6. useRef()
+7. useMemo()
+8. useCallback()
+9. useReducer()
+10. useLayoutEffect()
+11. Custom Hooks
+12. Dependency Array
+13. Cleanup Function
+14. Component Lifecycle
+15. Re-rendering
+
+
+PHASE 4: ADVANCED REACT CONCEPTS
+----------------------------------
+1. Component Lifecycle
+2. Controlled Components
+3. Uncontrolled Components
+4. Lifting State Up
+5. Prop Drilling
+6. Context API
+7. React.memo()
+8. Higher Order Components (HOC)
+9. Lazy Loading
+10. Code Splitting
+11. React Suspense
+12. Error Boundaries
+13. React Portals
+14. Reconciliation
+15. State Management
+16. Redux
+17. Redux Toolkit
+18. Redux Middleware
+19. React Strict Mode
+
+
+PHASE 5: REACT ROUTER
+----------------------------------
+1. What is React Router?
+2. Installing React Router
+3. BrowserRouter
+4. Routes and Route
+5. Link and NavLink
+6. useNavigate()
+7. useParams()
+8. useLocation()
+9. Nested Routing
+10. Dynamic Routing
+11. Protected Routes
+12. 404 Page
+
+
+PHASE 6: API INTEGRATION
+----------------------------------
+1. What is REST API?
+2. Fetch API
+3. Axios
+4. GET Request
+5. POST Request
+6. PUT Request
+7. PATCH Request
+8. DELETE Request
+9. API Response Handling
+10. Loading State
+11. Error Handling
+12. Authentication
+13. JWT Token
+14. Local Storage
+15. Session Storage
+16. Environment Variables
+17. Integrating React with Spring Boot
+
+
+PHASE 7: STYLING AND UI
+----------------------------------
+1. CSS in React
+2. CSS Modules
+3. Bootstrap
+4. Tailwind CSS
+5. Material UI (MUI)
+6. Responsive Web Design
+7. Flexbox
+8. CSS Grid
+9. Forms and Validation
+10. React Icons
+
+
+PHASE 8: TESTING AND DEPLOYMENT
+----------------------------------
+1. Unit Testing
+2. Component Testing
+3. Vitest
+4. React Testing Library
+5. Mock API
+6. Production Build
+7. Environment Configuration
+8. Git and GitHub
+9. Deployment using Vercel
+10. Deployment using Netlify
+
+
+PHASE 9: PRACTICAL PROJECTS
+----------------------------------
+
+BEGINNER LEVEL:
+1. Todo Application
+2. Calculator Application
+3. Weather Application
+4. Digital Clock
+5. Random Password Generator
+
+INTERMEDIATE LEVEL:
+1. E-commerce Application
+2. Employee Management System
+3. Expense Tracker
+4. Movie Search Application
+5. Blog Application
+
+ADVANCED LEVEL:
+1. Full Stack Employee Management System
+2. Full Stack E-commerce Application
+3. Library Management System
+4. Authentication and Authorization System
+5. Admin Dashboard
+
+
+PHASE 10: INTERVIEW PREPARATION
+----------------------------------
+1. React.js Basic Interview Questions
+2. React Components and Props
+3. State and Props Differences
+4. React Hooks Interview Questions
+5. Virtual DOM and Real DOM
+6. React Lifecycle Methods
+7. React Router Questions
+8. Redux and Context API
+9. API Integration Questions
+10. Performance Optimization
+11. Scenario-Based Questions
+12. Practical Coding Questions
+
+
+RECOMMENDED DURATION: 8-10 WEEKS
+
+TECHNOLOGY STACK:
+HTML, CSS, JavaScript, React.js, Redux Toolkit,
+React Router, Axios, Tailwind CSS, Spring Boot
+and MySQL.
+
+==================================================
+                  END OF SYLLABUS
+==================================================
